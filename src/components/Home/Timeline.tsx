@@ -20,7 +20,7 @@ const timelineItems = [
   },
   {
     icon: Award,
-    title: '270+ LeetCode Problems Solved',
+    title: '300+ LeetCode Problems Solved',
     subtitle: 'Data Structures & Algorithms',
     period: '2026',
     status: 'Active',
