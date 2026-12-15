@@ -26,7 +26,7 @@ export default function Hero() {
         <img
           src={profile_img}
           alt="Abhay Narkhede"
-          className="w-[140px] h-[140px] sm:w-[200px] sm:h-[200px] rounded-[40%] block object-fill mx-auto"
+          className="w-[140px] h-[140px] sm:w-[200px] sm:h-[200px] rounded-[40%] block object-cover mx-auto"
         />
       </div>
 
