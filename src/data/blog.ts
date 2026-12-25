@@ -13,6 +13,26 @@ export interface BlogArticle {
 }
 
 export const blogArticles: BlogArticle[] = [
+
+  {
+    id: 'tokentrim-cost-optimizer',
+    title: 'Building TokenTrim: An LLM Cost Optimization Engine',
+    description:
+      'How I built a full-stack AI cost optimization platform using Next.js, Gemini, and a deterministic engine that prevents double-counting savings.',
+    category: 'Projects',
+    date: '2026-12-25',
+    readTime: '7 min',
+    slug: 'tokentrim-cost-optimizer',
+    featured: true,
+    tags: [
+      'TokenTrim',
+      'Next.js',
+      'TypeScript',
+      'AI Engineering',
+      'System Design',
+      'Cost Optimization'
+    ]
+  },
   {
     id: 'fastjoin-v1',
     title: 'FastJoin V1 Is Live 🚀',
