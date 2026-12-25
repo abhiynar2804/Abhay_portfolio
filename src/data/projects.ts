@@ -2,6 +2,8 @@
 // Project data — single source of truth for the Projects section.
 // To add a new project, just add an object here. No UI changes needed.
 // ─────────────────────────────────────────────────────────────
+
+import tokentrimImage from "../assets/TokenTrim.png";
 import fastjoinImage from "../assets/fastjoin.png";
 import activepaintsImage from "../assets/activepaints.png";
 import velozityDashboardImage from "../assets/velozity-dashboard.png";
@@ -32,6 +34,57 @@ export interface Project {
 
 export const projects: Project[] = [
   // ══ Personal projects ═════════════════════════════════════
+
+
+  {
+    slug: "tokentrim",
+    title: "TokenTrim — LLM Cost Optimizer",
+    tagline:
+      "A full-stack AI cost optimization platform that analyzes LLM workloads across multiple providers and estimates savings through intelligent model selection, routing, caching, and batch processing.",
+    image: tokentrimImage,
+    liveUrl: "https://llm-cost-optimizer-teal-theta.vercel.app/",
+    githubUrl: "https://github.com/abhiynar2804/llm-cost-optimizer",
+    techStack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "Prisma",
+      "Google Gemini",
+      "Zod",
+      "Upstash Redis",
+      "Recharts",
+      "Vitest",
+      "Vercel",
+    ],
+    category: "personal",
+    overview:
+      "TokenTrim is a full-stack LLM cost optimization application built to help developers and startups understand and reduce API expenditure. Users can describe their AI workload in natural language or enter structured usage details, compare provider pricing, explore quality-aware model alternatives, and generate shareable reports with estimated monthly and annual savings.",
+    problem:
+      "Teams often adopt powerful LLMs without regularly reviewing whether every task requires an expensive model. Classification, extraction, and summarization workloads may be suitable for less expensive alternatives. Managing model prices, prompt caching, batch discounts, and routing strategies across providers is complex, while independently calculated savings can produce unrealistic estimates.",
+    solution:
+      "Built a workload analysis platform that combines AI-assisted data extraction with a deterministic TypeScript cost engine. Google Gemini converts natural-language descriptions into editable, validated workload inputs. The engine then evaluates provider pricing and applies compatible optimization strategies sequentially to estimate savings without double-counting discounts.",
+    features: [
+      "Multi-provider pricing catalog covering OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and hosted open-weight models",
+      "Natural-language workload extraction using Google Gemini",
+      "Zod-validated AI responses with user review and manual fallback",
+      "Support for multiple workload lines and configurable token usage",
+      "Deterministic monthly cost calculation and savings estimation",
+      "Quality-aware model downgrade and alternative recommendations",
+      "Task-based model routing and prompt caching analysis",
+      "Batch processing cost optimization with provider-specific rules",
+      "Interactive dashboard with cost breakdowns and savings charts",
+      "Shareable reports with privacy-conscious public data",
+      "PostgreSQL-backed report persistence and optional email delivery",
+      "Redis-based rate limiting and daily AI API spending controls",
+      "Automated tests and CI workflow",
+    ],
+    role:
+      "Independent full-stack project — designed the product workflow and system architecture, built the frontend and backend, implemented the deterministic cost engine, integrated Google Gemini for structured workload extraction, designed PostgreSQL data models with Prisma, implemented API validation and security controls, wrote automated tests, documented engineering trade-offs, and deployed the application on Vercel.",
+    challenges:
+      "The most significant challenge was making optimization estimates mathematically consistent. Independently applying model downgrades, caching, routing, and batch discounts can count the same savings multiple times. I addressed this using a sequential cost waterfall and provider-specific eligibility rules. Another challenge was separating probabilistic AI extraction from deterministic financial calculations, with structured validation, editable inputs, and bounded API usage. This project strengthened my skills in system design, algorithmic business logic, AI integration, cost modeling, automated testing, and production deployment.",
+  },
+
 
   {
     slug: "fastjoin",
